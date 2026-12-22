@@ -1,0 +1,6 @@
+{
+  "name": "ESP32 Smart Environment Monitoring System",
+  "description": "Real-time black-and-red IoT control-room dashboard streaming live ESP32 sensor readings from ThingSpeak Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
